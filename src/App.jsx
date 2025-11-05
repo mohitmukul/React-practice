@@ -11,6 +11,8 @@ import { UserProvider } from "./Day3/Context/User-Context";
 import { LoginForm } from "./Day3/Components/loginForm";
 import { Header } from "./Day3/Components/Header";
 import { Dashboard } from "./Day3/Components/Dashboard";
+import {  Todo } from "./Day4/Components/TodoList";
+import { DataFetcher } from "./Day4/Components/ApiCall";
 
 function App() {
   //const [darkMode, setDarkMode] = useState(false);
@@ -21,12 +23,10 @@ function App() {
 
       <UserProvider>
       <div
-        className={` min-h-screen  bg-gray-100`}>
+        className={`flex justify-center items-center min-h-screen  bg-gray-100`}>
 
-          <Header/>
-          <LoginForm/>
-          <Dashboard/>
-        
+         <DataFetcher/>
+  
       </div>
       </UserProvider>
     </ThemeProvider>

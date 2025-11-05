@@ -121,6 +121,21 @@ useEffect(() => {
 - Hook naming convention (starts with "use")
 - Show/Hide functionality
 
+ Day 6: Revision & Practice (Nov 2, 2024)
+
+#### 7. Todo List Complete (`day6-revision/TodoList.jsx`)
+**Concepts:** All hooks combined
+- CRUD operations
+- State management
+- Array methods
+- Filtering
+
+#### 8. Data Fetcher (`day6-revision/DataFetcher.jsx`)
+**Concepts:** useEffect + API calls
+- Async operations
+- Loading states
+- Error handling
+
 **Code Highlights:**
 ```jsx
 function useToggle(initialValue = false) {
@@ -138,7 +153,7 @@ function useToggle(initialValue = false) {
 npm install
 
 # Start development server
-npm start
+npm run dev
 ```
 
 App runs on http://localhost:3000
@@ -183,10 +198,19 @@ Each example is a separate component that can be imported and displayed.
 Global theme management using Context API.
 
 ## What I Learned
+- state Management
+- useState hook
+- useEffect hook
 - Creating Context
 - Provider pattern
 - useContext hook
 - Avoiding prop drilling
+- Creating Coustom hooks
+- UseFetch hook
+- UsePrev hook 
+- UseForm hook
+- Api call (Data fetching)
+
 
 ## Features
 - Toggle dark/light theme
@@ -198,14 +222,19 @@ Global theme management using Context API.
 - Conditional rendering based on login status
 - User data available anywhere in app
 
+- Coustoms hook for the todolist
+- Modern Todo app
+- Api call with dynamic routes
+
 ---
 
 ## 📊 Progress
 
-- **Total Examples:** 6
+- **Total Examples:** 10
 - **Day 1 (Oct 27):** 3 examples (useState, useEffect)
 - **Day 2 (Oct 28):** 3 examples (useRef, custom hooks)
 - **Day 3 (nov 1):** 2 examples (Context API)
+- **Day 4 (nov 5):** 2 examples (Datefetching,list & keys,Coustom hooks)
 
 ---
 
@@ -220,11 +249,11 @@ Global theme management using Context API.
 
 This project uses:
 - React 18
-- Tailwind CSS (if used)
+- Tailwind CSS 
 - Modern JavaScript (ES6+)
 
 All examples are built as separate components for modularity and can be reused in other projects.
 
 ---
 
-*Last Updated: Nov 1, 2024*
+*Last Updated: Nov 5, 2024*
